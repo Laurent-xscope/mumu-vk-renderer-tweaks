@@ -1,0 +1,338 @@
+[
+  {
+    "tag": "B2_1_mvk_fastmath_64cmd",
+    "webgl": {
+      "tag": "B2_1_mvk_fastmath_64cmd",
+      "salt": "1796212671176",
+      "glError": 0,
+      "samplePx": [
+        16,
+        5,
+        78,
+        255
+      ],
+      "info": {
+        "vendor": "WebKit",
+        "renderer": "WebKit WebGL",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shading": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "unmaskedRenderer": "Adreno (TM) 640"
+      },
+      "metrics": {
+        "t1_mediump_alu_ms": 23.900000000001455,
+        "t2_compile_ms": 131.70000000000437,
+        "t2_firstdraw_ms": 1183.8999999999978,
+        "t2_shader_total_ms": 1315.6000000000022,
+        "t3_drawcall_ubo_fbo_ms": 250,
+        "t4_buffer_subdata_ms": 165.5,
+        "t5_mipmap_ms": 76.5,
+        "t6_alloc_churn_ms": 78.29999999999927
+      }
+    },
+    "ui_hwui": {
+      "total_frames": 210.0,
+      "janky_count": 0,
+      "janky_pct": 0.0,
+      "p50_ms": 5.0,
+      "p90_ms": 6.0,
+      "p95_ms": 8.0,
+      "p99_ms": 10.0
+    },
+    "console_errors": [],
+    "mvk_perf_summary": []
+  },
+  {
+    "tag": "B2_2_mvk_fastmath_prefill0",
+    "webgl": {
+      "tag": "B2_2_mvk_fastmath_prefill0",
+      "salt": "1796212701214",
+      "glError": 0,
+      "samplePx": [
+        16,
+        5,
+        78,
+        255
+      ],
+      "info": {
+        "vendor": "WebKit",
+        "renderer": "WebKit WebGL",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shading": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "unmaskedRenderer": "Adreno (TM) 640"
+      },
+      "metrics": {
+        "t1_mediump_alu_ms": 30.600000000000364,
+        "t2_compile_ms": 131.29999999999927,
+        "t2_firstdraw_ms": 1093.2999999999975,
+        "t2_shader_total_ms": 1224.5999999999967,
+        "t3_drawcall_ubo_fbo_ms": 259.39999999999964,
+        "t4_buffer_subdata_ms": 171,
+        "t5_mipmap_ms": 75.40000000000146,
+        "t6_alloc_churn_ms": 81.09999999999854
+      }
+    },
+    "ui_hwui": {
+      "total_frames": 208.0,
+      "janky_count": 0,
+      "janky_pct": 0.0,
+      "p50_ms": 5.0,
+      "p90_ms": 5.0,
+      "p95_ms": 6.0,
+      "p99_ms": 7.0
+    },
+    "console_errors": [],
+    "mvk_perf_summary": []
+  },
+  {
+    "tag": "B2_3_angle_fp16_warmup_async",
+    "webgl": {
+      "tag": "B2_3_angle_fp16_warmup_async",
+      "salt": "1796212730312",
+      "glError": 0,
+      "samplePx": [
+        16,
+        5,
+        78,
+        255
+      ],
+      "info": {
+        "vendor": "WebKit",
+        "renderer": "WebKit WebGL",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shading": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "unmaskedRenderer": "Adreno (TM) 640"
+      },
+      "metrics": {
+        "t1_mediump_alu_ms": 19.5,
+        "t2_compile_ms": 1130.4999999999982,
+        "t2_firstdraw_ms": 144.60000000000036,
+        "t2_shader_total_ms": 1275.0999999999985,
+        "t3_drawcall_ubo_fbo_ms": 267.5,
+        "t4_buffer_subdata_ms": 164.70000000000073,
+        "t5_mipmap_ms": 78.90000000000146,
+        "t6_alloc_churn_ms": 80.70000000000073
+      }
+    },
+    "ui_hwui": {
+      "total_frames": 211.0,
+      "janky_count": 0,
+      "janky_pct": 0.0,
+      "p50_ms": 5.0,
+      "p90_ms": 6.0,
+      "p95_ms": 6.0,
+      "p99_ms": 9.0
+    },
+    "console_errors": [],
+    "mvk_perf_summary": []
+  },
+  {
+    "tag": "B2_4_angle_plus_fbo_submit",
+    "webgl": {
+      "tag": "B2_4_angle_plus_fbo_submit",
+      "salt": "1796212759420",
+      "glError": 0,
+      "samplePx": [
+        16,
+        5,
+        78,
+        255
+      ],
+      "info": {
+        "vendor": "WebKit",
+        "renderer": "WebKit WebGL",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shading": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "unmaskedRenderer": "Adreno (TM) 640"
+      },
+      "metrics": {
+        "t1_mediump_alu_ms": 22.700000000000728,
+        "t2_compile_ms": 1216.5999999999967,
+        "t2_firstdraw_ms": 144.70000000000255,
+        "t2_shader_total_ms": 1361.2999999999993,
+        "t3_drawcall_ubo_fbo_ms": 244.6999999999989,
+        "t4_buffer_subdata_ms": 167.8000000000011,
+        "t5_mipmap_ms": 80.70000000000073,
+        "t6_alloc_churn_ms": 73.90000000000146
+      }
+    },
+    "ui_hwui": {
+      "total_frames": 209.0,
+      "janky_count": 0,
+      "janky_pct": 0.0,
+      "p50_ms": 5.0,
+      "p90_ms": 16.0,
+      "p95_ms": 19.0,
+      "p99_ms": 24.0
+    },
+    "console_errors": [],
+    "mvk_perf_summary": []
+  },
+  {
+    "tag": "B2_5_angle_plus_cpu_subdata",
+    "webgl": {
+      "tag": "B2_5_angle_plus_cpu_subdata",
+      "salt": "1796212790688",
+      "glError": 0,
+      "samplePx": [
+        16,
+        5,
+        78,
+        255
+      ],
+      "info": {
+        "vendor": "WebKit",
+        "renderer": "WebKit WebGL",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shading": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "unmaskedRenderer": "Adreno (TM) 640"
+      },
+      "metrics": {
+        "t1_mediump_alu_ms": 21.200000000000728,
+        "t2_compile_ms": 1115.4999999999945,
+        "t2_firstdraw_ms": 144.00000000000546,
+        "t2_shader_total_ms": 1259.5,
+        "t3_drawcall_ubo_fbo_ms": 262.2999999999993,
+        "t4_buffer_subdata_ms": 48.29999999999927,
+        "t5_mipmap_ms": 74,
+        "t6_alloc_churn_ms": 72
+      }
+    },
+    "ui_hwui": {
+      "total_frames": 208.0,
+      "janky_count": 0,
+      "janky_pct": 0.0,
+      "p50_ms": 5.0,
+      "p90_ms": 6.0,
+      "p95_ms": 16.0,
+      "p99_ms": 19.0
+    },
+    "console_errors": [],
+    "mvk_perf_summary": []
+  },
+  {
+    "tag": "B2_6_angle_plus_mip_compute",
+    "webgl": {
+      "tag": "B2_6_angle_plus_mip_compute",
+      "salt": "1796212821342",
+      "glError": 0,
+      "samplePx": [
+        16,
+        5,
+        78,
+        255
+      ],
+      "info": {
+        "vendor": "WebKit",
+        "renderer": "WebKit WebGL",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shading": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "unmaskedRenderer": "Adreno (TM) 640"
+      },
+      "metrics": {
+        "t1_mediump_alu_ms": 22.899999999999636,
+        "t2_compile_ms": 1131.2000000000007,
+        "t2_firstdraw_ms": 152.20000000000073,
+        "t2_shader_total_ms": 1283.4000000000015,
+        "t3_drawcall_ubo_fbo_ms": 265.1000000000022,
+        "t4_buffer_subdata_ms": 170.39999999999782,
+        "t5_mipmap_ms": 42.10000000000218,
+        "t6_alloc_churn_ms": 80.90000000000146
+      }
+    },
+    "ui_hwui": {
+      "total_frames": 209.0,
+      "janky_count": 0,
+      "janky_pct": 0.0,
+      "p50_ms": 5.0,
+      "p90_ms": 5.0,
+      "p95_ms": 6.0,
+      "p99_ms": 9.0
+    },
+    "console_errors": [],
+    "mvk_perf_summary": []
+  },
+  {
+    "tag": "B2_7_angle_plus_agg_barrier",
+    "webgl": {
+      "tag": "B2_7_angle_plus_agg_barrier",
+      "salt": "1796212849651",
+      "glError": 0,
+      "samplePx": [
+        16,
+        5,
+        78,
+        255
+      ],
+      "info": {
+        "vendor": "WebKit",
+        "renderer": "WebKit WebGL",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shading": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "unmaskedRenderer": "Adreno (TM) 640"
+      },
+      "metrics": {
+        "t1_mediump_alu_ms": 19.69999999999891,
+        "t2_compile_ms": 1168.2999999999993,
+        "t2_firstdraw_ms": 147.100000000004,
+        "t2_shader_total_ms": 1315.4000000000033,
+        "t3_drawcall_ubo_fbo_ms": 258.7999999999993,
+        "t4_buffer_subdata_ms": 165.10000000000036,
+        "t5_mipmap_ms": 77.5,
+        "t6_alloc_churn_ms": 71.89999999999964
+      }
+    },
+    "ui_hwui": {
+      "total_frames": 210.0,
+      "janky_count": 0,
+      "janky_pct": 0.0,
+      "p50_ms": 5.0,
+      "p90_ms": 5.0,
+      "p95_ms": 6.0,
+      "p99_ms": 9.0
+    },
+    "console_errors": [],
+    "mvk_perf_summary": []
+  },
+  {
+    "tag": "B2_8_angle_nocompress",
+    "webgl": {
+      "tag": "B2_8_angle_nocompress",
+      "salt": "1796212879951",
+      "glError": 0,
+      "samplePx": [
+        16,
+        5,
+        78,
+        255
+      ],
+      "info": {
+        "vendor": "WebKit",
+        "renderer": "WebKit WebGL",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "shading": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+        "unmaskedRenderer": "Adreno (TM) 640"
+      },
+      "metrics": {
+        "t1_mediump_alu_ms": 20.099999999998545,
+        "t2_compile_ms": 1147.2999999999938,
+        "t2_firstdraw_ms": 155.8000000000029,
+        "t2_shader_total_ms": 1303.0999999999967,
+        "t3_drawcall_ubo_fbo_ms": 264.7999999999993,
+        "t4_buffer_subdata_ms": 165.40000000000146,
+        "t5_mipmap_ms": 81.40000000000146,
+        "t6_alloc_churn_ms": 82.59999999999854
+      }
+    },
+    "ui_hwui": {
+      "total_frames": 211.0,
+      "janky_count": 0,
+      "janky_pct": 0.0,
+      "p50_ms": 5.0,
+      "p90_ms": 5.0,
+      "p95_ms": 5.0,
+      "p99_ms": 8.0
+    },
+    "console_errors": [],
+    "mvk_perf_summary": []
+  }
+]

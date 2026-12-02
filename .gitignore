@@ -1,0 +1,30 @@
+# Proprietary binaries / IDA / Ghidra databases (never commit)
+*.dylib
+*.so
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.gzf
+*.gpr
+*.rep/
+
+# VM configs, disk images, logs, and caches
+*.log
+*.db
+*.db-wal
+*.db-shm
+*.qcow2
+vm.json
+console.log*
+manager.log*
+shell.log*
+
+# macOS & Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
